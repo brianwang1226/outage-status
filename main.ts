@@ -1,5 +1,5 @@
 // The 3 A.M. Outage Status Page: One Calm Line (make.fun entry)
-// Gate 1-140 characters, one line.
+// Gate 1-140 characters, one line. Verified length: 86 chars, one line, checked 2026-12-16.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
